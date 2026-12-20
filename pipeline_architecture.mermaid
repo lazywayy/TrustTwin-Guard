@@ -1,0 +1,28 @@
+flowchart LR
+    A[Raw Telemetry (MQTT/CSV)] --> B[Schema Validation]
+    B --> C[Device ID Check]
+    C --> D[HMAC Verification]
+    D --> E[Freshness Check]
+    E --> F[Sequence Tracking]
+    F --> G[Thermal Twin Estimation]
+    G --> H[Residual Calculation]
+    H --> I[Decision Engine]
+    I --> J[Classification Matrix]
+    J --> K[Action Dispatcher]
+    K --> L{Action}
+    L -->|ALLOW| M[Normal Operation]
+    L -->|HOLD| N[Hold / Alert]
+    L -->|ISOLATE| O[Isolate Device]
+    L -->|SAFE_MODE| P[Enter Safe Mode]
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#bbf,stroke:#333,stroke-width:2px
+    style C fill:#bbf,stroke:#333,stroke-width:2px
+    style D fill:#bbf,stroke:#333,stroke-width:2px
+    style E fill:#bbf,stroke:#333,stroke-width:2px
+    style F fill:#bbf,stroke:#333,stroke-width:2px
+    style G fill:#bfb,stroke:#333,stroke-width:2px
+    style H fill:#bfb,stroke:#333,stroke-width:2px
+    style I fill:#ff9,stroke:#333,stroke-width:2px
+    style J fill:#ff9,stroke:#333,stroke-width:2px
+    style K fill:#ff9,stroke:#333,stroke-width:2px
+    style L fill:#fcc,stroke:#333,stroke-width:2px

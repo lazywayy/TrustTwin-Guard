@@ -1,0 +1,11 @@
+device_id,seq,timestamp,temp_c,current_rms_a,vib_rms_g,sample_window_ms,firmware_version,scenario,hmac
+motor01-node01,1,2026-10-18T12:00:00+00:00,30.0,0.75,0.05,1000,test-1.0.0,NORMAL,placeholder_hmac_1
+motor01-node01,2,2026-10-18T12:00:01+00:00,30.1,0.76,0.051,1000,test-1.0.0,NORMAL,placeholder_hmac_2
+motor01-node01,3,2026-10-18T12:00:02+00:00,30.2,0.77,0.052,1000,test-1.0.0,NORMAL,placeholder_hmac_3
+motor01-node01,4,2026-10-18T12:00:03+00:00,30.3,0.78,0.053,1000,test-1.0.0,NORMAL,placeholder_hmac_4
+motor01-node01,5,2026-10-18T12:00:04+00:00,30.4,0.79,0.054,1000,test-1.0.0,NORMAL,placeholder_hmac_5
+motor01-node01,6,2026-10-18T12:00:05+00:00,30.5,0.80,0.055,1000,test-1.0.0,NORMAL,placeholder_hmac_6
+motor01-node01,7,2026-10-18T12:00:06+00:00,30.6,0.81,0.056,1000,test-1.0.0,NORMAL,placeholder_hmac_7
+motor01-node01,8,2026-10-18T12:00:07+00:00,30.7,0.82,0.057,1000,test-1.0.0,NORMAL,placeholder_hmac_8
+motor01-node01,9,2026-10-18T12:00:08+00:00,30.8,0.83,0.058,1000,test-1.0.0,NORMAL,placeholder_hmac_9
+motor01-node01,10,2026-10-18T12:00:09+00:00,30.9,0.84,0.059,1000,test-1.0.0,NORMAL,placeholder_hmac_10

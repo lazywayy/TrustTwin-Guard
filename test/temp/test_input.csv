@@ -1,0 +1,4 @@
+device_id,seq,timestamp,temp_c,current_rms_a,vib_rms_g,sample_window_ms,firmware_version,scenario,hmac
+motor01-node01,1,2026-10-26T15:05:40.193265+00:00,15.0,0.75,0.05,1000,test-1.0.0,TEST,2a24504092246d1c83a60e8109ba1ec7c06f74d605a6c92227e38e762217dc88
+motor01-node01,2,2026-10-26T15:05:40.193265+00:00,30.2,0.75,0.05,1000,test-1.0.0,TEST,ad81d7d579d3e9fa2e6524d81dadc292b38ea5a63bc46bb43ff1b3f9ec0c145c
+motor01-node01,3,2026-10-26T15:05:40.193265+00:00,30.3,0.75,0.05,1000,test-1.0.0,TEST,dfb440dd54bce069f9cfdbf48fd372e023277df1f2efa8f383eafa603cc2ac44

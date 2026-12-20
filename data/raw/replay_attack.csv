@@ -1,0 +1,7 @@
+device_id,seq,timestamp,temp_c,current_rms_a,vib_rms_g,sample_window_ms,firmware_version,scenario
+motor01-node01,1,2026-10-07T17:43:07.580301+00:00,30.097,0.716,0.0511,1000,simulator-1.0.0,NORMAL
+motor01-node01,2,2026-10-07T17:43:08.581272+00:00,30.189,0.726,0.0502,1000,simulator-1.0.0,NORMAL
+motor01-node01,3,2026-10-07T17:43:09.582602+00:00,30.32,0.754,0.0591,1000,simulator-1.0.0,NORMAL
+motor01-node01,4,2026-10-07T17:43:10.582965+00:00,30.178,0.742,0.0583,1000,simulator-1.0.0,NORMAL
+motor01-node01,5,2026-10-07T17:43:11.583557+00:00,30.472,0.761,0.0571,1000,simulator-1.0.0,NORMAL
+motor01-node01,3,2026-10-07T17:43:09.582602+00:00,30.32,0.754,0.0591,1000,simulator-1.0.0,REPLAY_ATTACK

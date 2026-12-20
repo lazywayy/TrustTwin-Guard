@@ -1,0 +1,10 @@
+pypdf
+pdfplumber
+pytesseract
+PyMuPDF
+paho-mqtt
+streamlit
+pandas
+numpy
+scikit-learn
+python-dotenv

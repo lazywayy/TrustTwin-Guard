@@ -1,0 +1,7 @@
+# Backend dependencies for FastAPI implementation
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-dotenv==1.0.1
+loguru==0.7.2
+pydantic==2.8.2
+# Existing dependencies (if any) can stay; they are already in requirements.txt

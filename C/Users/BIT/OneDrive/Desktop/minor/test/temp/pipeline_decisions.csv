@@ -1,0 +1,4 @@
+device_id,seq,timestamp,temp_c,current_rms_a,vib_rms_g,hmac,validation_status,validation_reason,predicted_temp_c,temperature_residual_c,physical_risk,telemetry_trust,classification,action,decision_reason
+motor01-node01,1,2026-10-26T15:03:02.679124+00:00,15.0,0.75,0.05,a026c2931d9babedaf9f6db0d9332f62332f14d782f52807b3b8bd367619837b,REJECTED,Invalid message HMAC,,,UNKNOWN,0.0,CYBER_TELEMETRY_ATTACK_LIKELY,ISOLATE,Invalid HMAC: potential integrity/security incident
+motor01-node01,2,2026-10-26T15:03:02.679274+00:00,30.2,0.75,0.05,04504307cc57a3babc4fc9e700ac49d244a15f9d6edfaf802661fb71b7e58c84,TRUSTED,All validation checks passed,29.97,0.23,LOW,1.0,NORMAL,ALLOW,Telemetry and physical state are consistent
+motor01-node01,3,2026-10-26T15:03:02.679323+00:00,30.3,0.75,0.05,435d6b6093836ddb6d3f6b9ddf3c29fa65ef3f5b6d46a6bb01151a19391da714,TRUSTED,All validation checks passed,29.94,0.36,LOW,1.0,NORMAL,ALLOW,Telemetry and physical state are consistent

@@ -1,0 +1,2 @@
+device_id,seq,timestamp,temp_c,current_rms_a,vib_rms_g,sample_window_ms,firmware_version,scenario,hmac,validation_status,validation_reason
+motor01-node01,1,2026-10-07T18:53:02.598753+00:00,15.161,0.737,0.0496,1000,simulator-1.0.0,TAMPERED_TEMPERATURE,4bc3f42be026f0b1ff190648cdd0be1a413a9dca3112bd2b0e5b198e93dee99c,REJECTED,Invalid message HMAC
